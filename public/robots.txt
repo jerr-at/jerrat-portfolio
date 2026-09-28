@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jerrat-portfolio-9p82.vercel.app/sitemap.xml
